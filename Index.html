@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Ordenar Nomes</title>
+</head>
+<body>
+
+<h2>Ordenar Nomes</h2>
+
+<input type="text" id="nomes" placeholder="Ana,Carlos,João">
+
+<button onclick="ordenar()">Ordenar</button>
+
+<ul id="lista"></ul>
+
+<script>
+
+function ordenar(){
+
+    let nomes = document.getElementById("nomes").value;
+
+    let vetor = nomes.split(",");
+
+    vetor.sort();
+
+    let lista = document.getElementById("lista");
+
+    lista.innerHTML = "";
+
+    for(let i = 0; i < vetor.length; i++){
+
+        lista.innerHTML += "<li>" + vetor[i].trim() + "</li>";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
